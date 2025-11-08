@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I LOVE YOU FYDUT ❤️‍🔥</title>
+<style>
+    body {
+        margin: 0;
+        overflow: hidden;
+        background: black;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    .love {
+        position: absolute;
+        top: -50px;
+        color: white;
+        font-size: 22px;
+        animation: fall 5s linear infinite;
+        text-shadow: 0 0 8px #ff4d79, 0 0 12px red;
+    }
+    @keyframes fall {
+        0% { transform: translateY(0); opacity: 1; }
+        100% { transform: translateY(110vh); opacity: 0; }
+    }
+</style>
+</head>
+<body>
+
+<script>
+    const text = "I LOVE YOU FYDUT ❤️‍🔥";
+
+    function createLove() {
+        const el = document.createElement("div");
+        el.className = "love";
+        el.innerText = text;
+        el.style.left = Math.random() * 100 + "vw";
+        el.style.animationDuration = 3 + Math.random() * 3 + "s";
+        document.body.appendChild(el);
+
+        setTimeout(() => {
+            el.remove();
+        }, 5000);
+    }
+
+    setInterval(createLove, 200);
+</script>
+
+</body>
+</html>
